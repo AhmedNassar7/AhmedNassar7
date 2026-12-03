@@ -25,7 +25,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="38.54333333333334 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="38.64666666666667 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g stroke-width="2" fill="none" fill-rule="evenodd">
@@ -53,10 +53,10 @@
                                     <span class="prefix">Master</span>
                                     contributor
                                     <div class="value-wrapper">
-                                        <div class="value">1373</div>
+                                        <div class="value">1374</div>
                                     </div>
                                 </div>
-                                <div class="text">Opened 1373 pull requests</div>
+                                <div class="text">Opened 1374 pull requests</div>
                             </div>
                         </div>
                         <div class="achievement a largeable-width-half">
@@ -209,7 +209,7 @@
                                 <div class="title">
                                     <span class="prefix">Super</span>
                                     developer
-                                    <span class="gh">ranked 1.01m out of 261m users</span>
+                                    <span class="gh">ranked 1.01m out of 262m users</span>
                                     <div class="value-wrapper">
                                         <div class="value">52</div>
                                     </div>
@@ -227,7 +227,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="78.13655030800821 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="78.34873374401094 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g xmlns="http://www.w3.org/2000/svg" transform="translate(5 4)" fill="none" fill-rule="evenodd">
@@ -303,7 +303,7 @@
                                 <div class="title">
                                     <span class="prefix">Great</span>
                                     influencer
-                                    <span class="gh">ranked 51.2k out of 261m users</span>
+                                    <span class="gh">ranked 51.3k out of 262m users</span>
                                     <div class="value-wrapper">
                                         <div class="value">279</div>
                                     </div>
@@ -357,7 +357,7 @@
                                     </defs>
                                     <svg xmlns="http://www.w3.org/2000/svg" class="gauge info">
                                         <circle class="gauge-base" r="25" cx="28" cy="28"/>
-                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="82.85285285285286 155"/>
+                                        <circle class="gauge-arc" transform="rotate(-90 28 28)" r="25" cx="28" cy="28" stroke-dasharray="83.00800800800802 155"/>
                                     </svg>
                                     <svg xmlns="http://www.w3.org/2000/svg" mask="url(#mask)">
                                         <g transform="translate(4 4)" fill="none" fill-rule="evenodd">
@@ -382,10 +382,10 @@
                                     Maintainer
                                     <span class="gh">ranked 119k out of 370m repositories</span>
                                     <div class="value-wrapper">
-                                        <div class="value">535</div>
+                                        <div class="value">536</div>
                                     </div>
                                 </div>
-                                <div class="text">Maintaining a repository with 535 stars</div>
+                                <div class="text">Maintaining a repository with 536 stars</div>
                             </div>
                         </div>
                         <div class="achievement c largeable-width-half">
@@ -429,7 +429,7 @@
                                 <div class="title">
                                     <span class="prefix"></span>
                                     Inspirer
-                                    <span class="gh">ranked 644k out of 370m repositories</span>
+                                    <span class="gh">ranked 645k out of 370m repositories</span>
                                     <div class="value-wrapper">
                                         <div class="value">24</div>
                                     </div>
